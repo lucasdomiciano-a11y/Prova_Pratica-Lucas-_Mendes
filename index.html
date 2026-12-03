@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastro Air Max TN</title>
+  <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+
+  <main class="container">
+    <h1>Nike Air Max Plus TN</h1>
+    <p>Cadastre-se para receber novidades e lançamentos exclusivos.</p>
+
+    <img 
+      src="img/air max tn sunset.jpg" 
+      alt="Tênis Nike Air Max" 
+      class="foto-tenis"
+    >
+
+    <form id="formCadastro">
+      <input type="text" id="nome" placeholder="Seu nome" required>
+      <input type="email" id="email" placeholder="Seu e-mail" required>
+      <select id="tamanho" required>
+        <option value="">Escolha sua numeração</option>
+        <option value="39">39</option>
+        <option value="40">40</option>
+        <option value="41">41</option>
+        <option value="42">42</option>
+      </select>
+      <button type="submit">Cadastrar</button>
+    </form>
+
+    <p id="mensagem"></p>
+    <ul id="lista"></ul>
+  </main>
+
+  <script src="JS/script.js"></script>
+</body>
+</html>
